@@ -1,4 +1,4 @@
-##Hi, I'm Vedansh  
+## Hi, I'm Vedansh  
 I’m learning Data Structures, Algorithms, and Web Development.  
 This profile tracks my coding journey, practice, and projects 🚀
 
