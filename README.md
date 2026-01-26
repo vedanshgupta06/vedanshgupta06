@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi there 
+Hi 👋 I'm Vedansh  
+I’m learning Data Structures, Algorithms, and Web Development.  
+This profile tracks my coding journey, practice, and projects 🚀
 
 <!--
 **vedanshgupta06/vedanshgupta06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
